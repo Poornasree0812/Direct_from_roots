@@ -1,0 +1,6 @@
+{
+  "name": "Direct Roots: Farmers First",
+  "description": "A direct-to-consumer agri-tech ecosystem with geolocation filtering, AI-driven crop intelligence, and a transparent support fund.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}

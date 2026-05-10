@@ -1,0 +1,17 @@
+{
+  "name": "Direct Roots",
+  "short_name": "Roots",
+  "description": "Direct-to-consumer agri-tech ecosystem.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#065f46",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2950/2950558.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
